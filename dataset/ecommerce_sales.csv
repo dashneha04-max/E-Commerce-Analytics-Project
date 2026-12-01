@@ -1,0 +1,9 @@
+Customer_ID,Customer_Name,City,Product,Category,Quantity,Price,Order_Date
+101,Rahul,Berhampur,Laptop,Electronics,1,45000,2026-01-05
+102,Anita,Bhubaneswar,Mobile,Electronics,2,15000,2026-01-06
+103,Ravi,Cuttack,Shirt,Clothing,3,800,2026-01-07
+104,Neha,Berhampur,Watch,Accessories,2,1200,2026-01-08
+105,Amit,Puri,Laptop,Electronics,1,50000,2026-01-09
+106,Sita,Cuttack,Dress,Clothing,2,1800,2026-01-10
+107,Rohan,Puri,Mobile,Electronics,1,15000,2026-01-11
+108,Anu,Berhampur,Shoes,Footwear,2,2500,2026-01-12
